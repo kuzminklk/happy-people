@@ -1,0 +1,20 @@
+.page {
+	padding-block: clamp(2.5rem, 5vw, 4rem) var(--section-y);
+}
+
+.header {
+	margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.title {
+	margin-top: 0.75rem;
+	font-size: var(--text-h1);
+	max-width: 18ch;
+}
+
+.lead {
+	margin-top: 1rem;
+	font-size: var(--text-lead);
+	color: var(--ink-muted);
+	max-width: 54ch;
+}

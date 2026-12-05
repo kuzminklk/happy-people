@@ -1,0 +1,74 @@
+.header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 1.5rem 2.5rem;
+	margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.title {
+	margin-top: 0.75rem;
+	font-size: var(--text-h1);
+}
+
+.lead {
+	margin-top: 0.9rem;
+	max-width: 52ch;
+	color: var(--ink-muted);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.75rem;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	background-color: var(--bg-card);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-md);
+	overflow: hidden;
+}
+
+.frame {
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+	background-color: var(--bg);
+}
+
+.image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.imageTop {
+	object-position: center 22%;
+}
+
+.body {
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+	padding: 1.45rem 1.5rem 1.7rem;
+}
+
+.cardTitle {
+	font-size: var(--text-h3);
+	color: var(--ink);
+}
+
+.cardText {
+	font-size: var(--text-small);
+	color: var(--ink-muted);
+	line-height: 1.65;
+}
+
+@media (min-width: 820px) {
+	.grid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
