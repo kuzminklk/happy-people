@@ -1,6 +1,6 @@
 'use client';
 
-import {useEffect, useState} from 'react';
+import {useState} from 'react';
 import Image from 'next/image';
 import {useSearchParams} from 'next/navigation';
 import type {MenuCategoryId, MenuTag} from '@/content/menu';
@@ -56,16 +56,21 @@ export default function MenuExplorer({
 	const isValidCategory = (val: string | null): val is MenuCategoryId =>
 		Boolean(val && categories.some((cat) => cat.id === val));
 
-	const [active, setActive] = useState<'all' | MenuCategoryId>(() =>
-		isValidCategory(paramCat) ? paramCat : 'all',
-	);
+	const [selection, setSelection] = useState<{
+		param: string | null;
+		value: 'all' | MenuCategoryId;
+	} | null>(null);
 
-	useEffect(() => {
-		if (isValidCategory(paramCat)) {
-			setActive(paramCat);
-		}
-		// eslint-disable-next-line react-hooks/exhaustive-deps
-	}, [paramCat]);
+	const active: 'all' | MenuCategoryId =
+		selection && selection.param === paramCat
+			? selection.value
+			: isValidCategory(paramCat)
+				? paramCat
+				: 'all';
+
+	const setActive = (value: 'all' | MenuCategoryId) => {
+		setSelection({param: paramCat, value});
+	};
 
 	const visibleCategories =
 		active === 'all' ? categories : categories.filter((cat) => cat.id === active);

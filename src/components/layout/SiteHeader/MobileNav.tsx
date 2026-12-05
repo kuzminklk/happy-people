@@ -34,14 +34,11 @@ export default function MobileNav({
 	hoursDisplay: string;
 	addressDisplay: string;
 }) {
-	const [open, setOpen] = useState(false);
 	const pathname = usePathname();
+	const [openForPath, setOpenForPath] = useState<string | null>(null);
+	const open = openForPath === pathname;
 	const triggerRef = useRef<HTMLButtonElement>(null);
 	const closeRef = useRef<HTMLButtonElement>(null);
-
-	useEffect(() => {
-		setOpen(false);
-	}, [pathname]);
 
 	useEffect(() => {
 		if (!open) return;
@@ -51,7 +48,7 @@ export default function MobileNav({
 
 		const onKey = (event: KeyboardEvent) => {
 			if (event.key === 'Escape') {
-				setOpen(false);
+				setOpenForPath(null);
 				triggerRef.current?.focus();
 			}
 		};
@@ -63,7 +60,7 @@ export default function MobileNav({
 	}, [open]);
 
 	const handleClose = () => {
-		setOpen(false);
+		setOpenForPath(null);
 		triggerRef.current?.focus();
 	};
 
@@ -76,7 +73,7 @@ export default function MobileNav({
 				aria-label={openLabel}
 				aria-expanded={open}
 				aria-controls="mobile-drawer"
-				onClick={() => setOpen(true)}
+				onClick={() => setOpenForPath(pathname)}
 			>
 				<MenuIcon size={22} />
 			</button>
@@ -111,7 +108,7 @@ export default function MobileNav({
 										<Link
 											href={item.href}
 											className={`${styles.drawerLink} ${active ? styles.active : ''}`}
-											onClick={() => setOpen(false)}
+											onClick={() => setOpenForPath(null)}
 										>
 											{item.label}
 										</Link>
