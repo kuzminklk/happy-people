@@ -1,0 +1,16 @@
+{
+	"contacts": {
+		"kicker": "Visit & booking",
+		"title": "See you at 9a Lenina Street",
+		"lead": "Walk in anytime for coffee and dessert, catch our daily lunch combo, or call ahead to reserve a table for your group.",
+		"cardBookingTitle": "Table booking",
+		"cardBookingNote": "Call our team to reserve a table inside or on the terrace, or to check dessert and merch availability.",
+		"cardHoursTitle": "Opening hours",
+		"cardHoursNote": "Our daily lunch combo runs every day from 11:00 to 16:00.",
+		"cardAddressTitle": "Volkovysk address",
+		"cardAddressNote": "Lenin Square, right in the centre of town. Dine in, sit on the veranda or order takeaway.",
+		"cardSocialTitle": "Daily specials & stories",
+		"cardSocialNote": "Follow our Instagram for daily soup updates, seasonal menus and behind-the-scenes café moments.",
+		"mapCoordsLabel": "Coordinates"
+	}
+}

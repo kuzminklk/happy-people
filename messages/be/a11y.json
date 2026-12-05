@@ -1,0 +1,14 @@
+{
+	"a11y": {
+		"skipToContent": "Перайсці да зместу",
+		"primaryNav": "Асноўная навігацыя",
+		"languageSwitch": "Выбар мовы",
+		"openMenu": "Адкрыць меню",
+		"closeMenu": "Закрыць меню",
+		"externalLink": "адкрыецца ў новай укладцы",
+		"lightboxLabel": "Прагляд фотаздымка",
+		"closeLightbox": "Закрыць прагляд",
+		"prevPhoto": "Папярэдні фотаздымак",
+		"nextPhoto": "Наступны фотаздымак"
+	}
+}

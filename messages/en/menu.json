@@ -1,0 +1,18 @@
+{
+	"menu": {
+		"kicker": "Café menu",
+		"title": "Crepes, UFO burgers, kitchen & coffee",
+		"lead": "Prepared fresh every day from quality ingredients — enjoy at our tables, out on the terrace or packed neatly to go.",
+		"filterLabel": "Menu categories",
+		"allCategories": "All items",
+		"empty": "No items in this category yet.",
+		"waiterNote": "Please check today’s pastry selection, soup of the day and full menu prices with our servers.",
+		"tags": {
+			"signature": "House favourite",
+			"savoury": "Savoury",
+			"sweet": "Sweet",
+			"seasonal": "Seasonal",
+			"takeaway": "Takeaway"
+		}
+	}
+}

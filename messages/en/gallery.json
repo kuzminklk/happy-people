@@ -1,0 +1,17 @@
+{
+	"gallery": {
+		"kicker": "Photo gallery",
+		"title": "Flavours, details & atmosphere",
+		"lead": "Moments from our café on Lenin Square: from morning orange bumble coffee out front to freshly folded crepes and UFO burgers.",
+		"filterLabel": "Gallery filter",
+		"filters": {
+			"all": "All photos",
+			"food": "Dishes & crepes",
+			"burgers": "UFO burgers",
+			"drinks": "Coffee & drinks",
+			"atmosphere": "Team & merch"
+		},
+		"openInstagramPost": "Open post on Instagram",
+		"photoCount": "{count} photos"
+	}
+}

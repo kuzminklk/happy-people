@@ -1,0 +1,14 @@
+{
+	"a11y": {
+		"skipToContent": "Перейти к содержанию",
+		"primaryNav": "Основная навигация",
+		"languageSwitch": "Выбор языка",
+		"openMenu": "Открыть меню",
+		"closeMenu": "Закрыть меню",
+		"externalLink": "откроется в новой вкладке",
+		"lightboxLabel": "Просмотр фотографии",
+		"closeLightbox": "Закрыть просмотр",
+		"prevPhoto": "Предыдущее фото",
+		"nextPhoto": "Следующее фото"
+	}
+}

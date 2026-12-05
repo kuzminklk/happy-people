@@ -1,0 +1,23 @@
+{
+	"common": {
+		"brand": "Счастливые люди",
+		"brandEyebrow": "Кафе · Волковыск",
+		"tagline": "Семейное кафе на площади Ленина в Волковыске",
+		"bookTable": "Забронировать стол",
+		"call": "Позвонить",
+		"phoneAria": "Позвонить для бронирования стола в кафе «Счастливые люди»",
+		"openMenu": "Смотреть меню",
+		"openGallery": "Вся галерея",
+		"openContacts": "Как добраться",
+		"openYandexMaps": "Открыть в Яндекс Картах",
+		"openGoogleMaps": "Открыть в Google Maps",
+		"instagram": "Instagram",
+		"hoursLabel": "Время работы",
+		"addressLabel": "Адрес",
+		"phoneLabel": "Бронь стола",
+		"lunchLabel": "Ланч-комбо",
+		"backHome": "На главную",
+		"readMore": "Подробнее",
+		"dineInOrTakeaway": "В зале и навынос"
+	}
+}

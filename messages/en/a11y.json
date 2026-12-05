@@ -1,0 +1,14 @@
+{
+	"a11y": {
+		"skipToContent": "Skip to content",
+		"primaryNav": "Primary navigation",
+		"languageSwitch": "Language selector",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu",
+		"externalLink": "opens in a new tab",
+		"lightboxLabel": "Photo viewer",
+		"closeLightbox": "Close photo viewer",
+		"prevPhoto": "Previous photo",
+		"nextPhoto": "Next photo"
+	}
+}

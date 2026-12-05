@@ -1,0 +1,28 @@
+{
+	"home": {
+		"heroKicker": "Volkovysk · Lenin Square",
+		"heroTitle": "Happiness lives in simple, delicious things",
+		"heroLead": "Warm breakfasts, signature crepes, crispy UFO burgers, golden Belarusian draniki, specialty coffee and a rooftop terrace right in central Volkovysk.",
+		"heroNote": "Open every day from 10:00 to 22:00 — dine in or takeaway.",
+		"heroImageBadge": "9a Lenina St",
+		"lunchKicker": "Midday special",
+		"lunchTitle": "Daily lunch combo for 13 BYN",
+		"lunchText": "Served every day from 11:00 to 16:00: homemade soup of the day paired with a crepe of your choice. Stay in our sunlit dining room or take it to go.",
+		"lunchScheduleLabel": "Lunch hours",
+		"lunchContentsLabel": "Includes",
+		"lunchContentsValue": "Soup + crepe",
+		"lunchFormatLabel": "Service",
+		"menuKicker": "Kitchen & bar",
+		"menuTitle": "Fresh from the kitchen today",
+		"menuLead": "From savoury filled crepes and five UFO burgers to velvety cream soups, crispy draniki and seasonal drinks.",
+		"spacesKicker": "Our spaces",
+		"spacesTitle": "Dining room, veranda & rooftop terrace",
+		"spacesLead": "Drop by for a morning coffee, an unhurried family lunch or an evening with friends.",
+		"galleryKicker": "In the frame",
+		"galleryTitle": "Daily mood from @s4l_cafe_volkovysk",
+		"galleryLead": "Real photographs of our dishes, seasonal specials and café celebrations.",
+		"visitKicker": "Come visit us",
+		"visitTitle": "Walk in for an open table or reserve ahead",
+		"visitText": "Find us at 9a Lenina St in Volkovysk. Call ahead to book a table for your group or check today’s patisserie selection."
+	}
+}

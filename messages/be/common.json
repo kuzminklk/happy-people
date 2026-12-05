@@ -1,0 +1,23 @@
+{
+	"common": {
+		"brand": "Шчаслівыя людзі",
+		"brandEyebrow": "Кафэ · Ваўкавыск",
+		"tagline": "Сямейнае кафэ на плошчы Леніна ў Ваўкавыску",
+		"bookTable": "Забраніраваць столік",
+		"call": "Патэлефанаваць",
+		"phoneAria": "Патэлефанаваць для браніравання століка ў кафэ «Шчаслівыя людзі»",
+		"openMenu": "Глядзець меню",
+		"openGallery": "Уся галерэя",
+		"openContacts": "Як дабрацца",
+		"openYandexMaps": "Адкрыць у Яндэкс Картах",
+		"openGoogleMaps": "Адкрыць у Google Maps",
+		"instagram": "Instagram",
+		"hoursLabel": "Час працы",
+		"addressLabel": "Адрас",
+		"phoneLabel": "Бронь століка",
+		"lunchLabel": "Ланч-комба",
+		"backHome": "На галоўную",
+		"readMore": "Падрабязней",
+		"dineInOrTakeaway": "У зале і з сабой"
+	}
+}

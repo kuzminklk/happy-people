@@ -1,0 +1,23 @@
+{
+	"common": {
+		"brand": "Happy People",
+		"brandEyebrow": "Café · Volkovysk",
+		"tagline": "Family café on Lenin Square in Volkovysk",
+		"bookTable": "Book a table",
+		"call": "Call now",
+		"phoneAria": "Call Happy People Café to book a table",
+		"openMenu": "Explore menu",
+		"openGallery": "Full gallery",
+		"openContacts": "Visit & map",
+		"openYandexMaps": "Open in Yandex Maps",
+		"openGoogleMaps": "Open in Google Maps",
+		"instagram": "Instagram",
+		"hoursLabel": "Opening hours",
+		"addressLabel": "Address",
+		"phoneLabel": "Table booking",
+		"lunchLabel": "Lunch combo",
+		"backHome": "Back home",
+		"readMore": "Read more",
+		"dineInOrTakeaway": "Dine in & takeaway"
+	}
+}
