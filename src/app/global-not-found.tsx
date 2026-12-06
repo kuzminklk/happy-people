@@ -2,6 +2,8 @@ import type {Metadata} from 'next';
 import Link from 'next/link';
 import {fontVariables} from '@/lib/fonts';
 import BrandMark from '@/components/ui/BrandMark';
+import {ThemeScript} from '@/components/theme/ThemeScript';
+import ThemeSwitcher from '@/components/theme/ThemeSwitcher';
 import './globals.css';
 
 /**
@@ -42,14 +44,29 @@ const locales = [
 
 export default function GlobalNotFound() {
 	return (
-		<html lang="ru" className={fontVariables}>
+		<html lang="ru" className={fontVariables} suppressHydrationWarning>
+			<head>
+				<ThemeScript />
+			</head>
 			<body>
 				<main id="main">
 					<div className="container" style={{paddingBlock: 'var(--section-y)'}}>
-						<div style={{marginBottom: '2.5rem'}}>
+						<div
+							style={{
+								display: 'flex',
+								alignItems: 'center',
+								justifyContent: 'space-between',
+								gap: '1rem',
+								marginBottom: '2.5rem',
+							}}
+						>
 							<Link href="/ru" aria-label="Кафе «Счастливые люди»">
 								<BrandMark title="Счастливые люди" eyebrow="Кафе · Волковыск" />
 							</Link>
+							<ThemeSwitcher
+								toDarkLabel="Переключить на тёмную тему"
+								toLightLabel="Переключить на светлую тему"
+							/>
 						</div>
 
 						<p className="kicker">404</p>

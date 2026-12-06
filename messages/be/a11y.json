@@ -9,6 +9,8 @@
 		"lightboxLabel": "Прагляд фотаздымка",
 		"closeLightbox": "Закрыць прагляд",
 		"prevPhoto": "Папярэдні фотаздымак",
-		"nextPhoto": "Наступны фотаздымак"
+		"nextPhoto": "Наступны фотаздымак",
+		"themeSwitchToDark": "Пераключыць на цёмную тэму",
+		"themeSwitchToLight": "Пераключыць на светлую тэму"
 	}
 }

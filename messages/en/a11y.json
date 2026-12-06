@@ -9,6 +9,8 @@
 		"lightboxLabel": "Photo viewer",
 		"closeLightbox": "Close photo viewer",
 		"prevPhoto": "Previous photo",
-		"nextPhoto": "Next photo"
+		"nextPhoto": "Next photo",
+		"themeSwitchToDark": "Switch to dark theme",
+		"themeSwitchToLight": "Switch to light theme"
 	}
 }

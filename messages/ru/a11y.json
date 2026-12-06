@@ -9,6 +9,8 @@
 		"lightboxLabel": "Просмотр фотографии",
 		"closeLightbox": "Закрыть просмотр",
 		"prevPhoto": "Предыдущее фото",
-		"nextPhoto": "Следующее фото"
+		"nextPhoto": "Следующее фото",
+		"themeSwitchToDark": "Переключить на тёмную тему",
+		"themeSwitchToLight": "Переключить на светлую тему"
 	}
 }

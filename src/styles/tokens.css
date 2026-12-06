@@ -1,21 +1,33 @@
 :root {
-	/* Surfaces */
+	/* Surfaces (Sunlit Cream — default light theme) */
 	--bg: #fbf8f1;
 	--bg-elevated: #f3ede0;
 	--bg-card: #ffffff;
 	--bg-forest: #1c3a2b;
 	--bg-forest-elevated: #264b38;
+	--header-bg: rgba(251, 248, 241, 0.92);
+	--badge-bg: rgba(251, 248, 241, 0.94);
+	--badge-ink: var(--bg-forest);
 
 	/* Ink */
 	--ink: #1b221d;
 	--ink-muted: #525e55;
 	--ink-on-dark: #fbf8f1;
 	--ink-on-dark-muted: #d1dcd3;
+	--brand-ink: var(--bg-forest);
 
 	/* Accents */
 	--accent: #c86a3b;
 	--accent-text: #9b471f;
 	--accent-soft: #e9b47b;
+
+	/* Interactive pills & primary buttons */
+	--btn-primary-bg: var(--bg-forest);
+	--btn-primary-ink: var(--ink-on-dark);
+	--btn-primary-hover: var(--bg-forest-elevated);
+	--pill-active-bg: var(--bg-forest);
+	--pill-active-ink: var(--ink-on-dark);
+	--pill-active-hover: var(--bg-forest-elevated);
 
 	/* Borders */
 	--border: rgba(27, 34, 29, 0.12);
@@ -25,11 +37,7 @@
 	/* Media overlays */
 	--media-ink: #fbf8f1;
 	--media-ink-muted: rgba(251, 248, 241, 0.88);
-	--media-scrim: linear-gradient(
-		180deg,
-		rgba(22, 42, 31, 0.18) 0%,
-		rgba(22, 42, 31, 0.78) 100%
-	);
+	--media-scrim: linear-gradient(180deg, rgba(22, 42, 31, 0.18) 0%, rgba(22, 42, 31, 0.78) 100%);
 
 	/* Typography */
 	--font-display: var(--font-serif), Georgia, 'Times New Roman', serif;
@@ -67,4 +75,40 @@
 	--duration-fast: 180ms;
 	--duration-base: 320ms;
 	--duration-slow: 540ms;
+}
+
+/* Evening Bistro — dark theme */
+[data-theme='dark'] {
+	--bg: #111c16;
+	--bg-elevated: #18271f;
+	--bg-card: #1e3026;
+	--bg-forest: #0b1510;
+	--bg-forest-elevated: #15251d;
+	--header-bg: rgba(17, 28, 22, 0.9);
+	--badge-bg: rgba(17, 28, 22, 0.88);
+	--badge-ink: #f5f1e6;
+
+	--ink: #f5f1e6;
+	--ink-muted: #b7c4ba;
+	--ink-on-dark: #f5f1e6;
+	--ink-on-dark-muted: #bfcbc1;
+	--brand-ink: #f5f1e6;
+
+	--accent: #e08b55;
+	--accent-text: #f0b77d;
+	--accent-soft: #f0b77d;
+
+	--btn-primary-bg: #f5f1e6;
+	--btn-primary-ink: #111c16;
+	--btn-primary-hover: #e7dfce;
+	--pill-active-bg: #f5f1e6;
+	--pill-active-ink: #111c16;
+	--pill-active-hover: #e7dfce;
+
+	--border: rgba(245, 241, 230, 0.13);
+	--border-strong: rgba(245, 241, 230, 0.26);
+	--border-on-dark: rgba(245, 241, 230, 0.14);
+
+	--shadow-soft: 0 14px 36px -12px rgba(0, 0, 0, 0.55);
+	--shadow-card: 0 4px 18px -4px rgba(0, 0, 0, 0.4);
 }

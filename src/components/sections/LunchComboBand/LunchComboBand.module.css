@@ -36,7 +36,7 @@
 	top: 1rem;
 	padding: 0.5rem 1rem;
 	border-radius: var(--radius-pill);
-	background-color: var(--bg);
+	background-color: var(--ink-on-dark);
 	color: var(--bg-forest);
 	font-weight: 700;
 	font-size: var(--text-small);

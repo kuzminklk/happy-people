@@ -1,0 +1,27 @@
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	border-radius: var(--radius-pill);
+	border: 1px solid var(--border);
+	background-color: var(--bg-elevated);
+	color: var(--ink);
+	flex-shrink: 0;
+	transition:
+		background-color var(--duration-fast) var(--ease-out),
+		border-color var(--duration-fast) var(--ease-out),
+		color var(--duration-fast) var(--ease-out);
+}
+
+.button:hover {
+	border-color: var(--border-strong);
+	color: var(--accent-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.button {
+		transition: none;
+	}
+}

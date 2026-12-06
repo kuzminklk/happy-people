@@ -8,6 +8,7 @@ import {site} from '@/lib/site';
 import {fontVariables} from '@/lib/fonts';
 import SiteHeader from '@/components/layout/SiteHeader/SiteHeader';
 import SiteFooter from '@/components/layout/SiteFooter/SiteFooter';
+import {ThemeScript} from '@/components/theme/ThemeScript';
 import '../globals.css';
 
 type LocaleLayoutProps = {
@@ -35,7 +36,11 @@ export const dynamicParams = false;
 export const viewport: Viewport = {
 	width: 'device-width',
 	initialScale: 1,
-	themeColor: '#fbf8f1',
+	themeColor: [
+		{media: '(prefers-color-scheme: light)', color: '#fbf8f1'},
+		{media: '(prefers-color-scheme: dark)', color: '#111c16'},
+	],
+	colorScheme: 'light dark',
 };
 
 export async function generateMetadata({
@@ -72,7 +77,9 @@ export async function generateMetadata({
 			description,
 			url: `/${locale}`,
 			locale: ogLocales[locale],
-			alternateLocale: routing.locales.filter((item) => item !== locale).map((item) => ogLocales[item]),
+			alternateLocale: routing.locales
+				.filter((item) => item !== locale)
+				.map((item) => ogLocales[item]),
 			images: [
 				{
 					url: site.ogImages[locale],
@@ -108,7 +115,10 @@ export default async function LocaleLayout({children, params}: LocaleLayoutProps
 	const jsonLd = buildCafeJsonLd(locale as Locale);
 
 	return (
-		<html lang={locale} className={fontVariables}>
+		<html lang={locale} className={fontVariables} suppressHydrationWarning>
+			<head>
+				<ThemeScript />
+			</head>
 			<body>
 				<NextIntlClientProvider locale={locale} messages={messages}>
 					<a className="skip-link" href="#main">

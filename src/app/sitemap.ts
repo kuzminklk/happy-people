@@ -9,7 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		routes.map((route) => ({
 			url: `${site.url}/${locale}${route}`,
 			lastModified: new Date(),
-			changeFrequency: route === '' || route === '/menu' ? ('weekly' as const) : ('monthly' as const),
+			changeFrequency:
+				route === '' || route === '/menu' ? ('weekly' as const) : ('monthly' as const),
 			priority: route === '' ? 1 : 0.75,
 		})),
 	);

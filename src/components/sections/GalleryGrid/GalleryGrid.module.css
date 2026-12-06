@@ -22,18 +22,18 @@
 }
 
 .pill:hover {
-	border-color: var(--bg-forest);
+	border-color: var(--ink);
 	background-color: var(--bg-elevated);
 }
 
 .pillActive {
-	background-color: var(--bg-forest);
-	border-color: var(--bg-forest);
-	color: var(--ink-on-dark);
+	background-color: var(--pill-active-bg);
+	border-color: var(--pill-active-bg);
+	color: var(--pill-active-ink);
 }
 
 .pillActive:hover {
-	background-color: var(--bg-forest-elevated);
+	background-color: var(--pill-active-hover);
 }
 
 .grid {

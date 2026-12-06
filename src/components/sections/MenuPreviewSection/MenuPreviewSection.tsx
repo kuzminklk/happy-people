@@ -46,11 +46,7 @@ export default function MenuPreviewSection({
 
 				<div className={styles.grid}>
 					{categories.map((cat) => (
-						<Link
-							key={cat.id}
-							href={`/menu?category=${cat.id}`}
-							className={styles.card}
-						>
+						<Link key={cat.id} href={`/menu?category=${cat.id}`} className={styles.card}>
 							<div className={styles.frame}>
 								<Image
 									src={cat.image.src}

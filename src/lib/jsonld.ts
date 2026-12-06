@@ -27,13 +27,8 @@ export function buildCafeJsonLd(locale: Locale) {
 		address: {
 			'@type': 'PostalAddress',
 			streetAddress:
-				locale === 'ru'
-					? 'ул. Ленина, 9а'
-					: locale === 'be'
-						? 'вул. Леніна, 9а'
-						: '9a Lenina St',
-			addressLocality:
-				locale === 'ru' ? 'Волковыск' : locale === 'be' ? 'Ваўкавыск' : 'Volkovysk',
+				locale === 'ru' ? 'ул. Ленина, 9а' : locale === 'be' ? 'вул. Леніна, 9а' : '9a Lenina St',
+			addressLocality: locale === 'ru' ? 'Волковыск' : locale === 'be' ? 'Ваўкавыск' : 'Volkovysk',
 			addressRegion:
 				locale === 'ru'
 					? 'Гродненская область'
@@ -50,15 +45,7 @@ export function buildCafeJsonLd(locale: Locale) {
 		openingHoursSpecification: [
 			{
 				'@type': 'OpeningHoursSpecification',
-				dayOfWeek: [
-					'Monday',
-					'Tuesday',
-					'Wednesday',
-					'Thursday',
-					'Friday',
-					'Saturday',
-					'Sunday',
-				],
+				dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
 				opens: cafe.hours.opens,
 				closes: cafe.hours.closes,
 			},

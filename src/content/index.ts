@@ -53,7 +53,9 @@ export function getMenuItems(locale: Locale, category?: MenuCategoryId) {
 }
 
 export function getGalleryItems(locale: Locale, category?: GalleryCategory) {
-	const filtered = category ? galleryItems.filter((item) => item.category === category) : galleryItems;
+	const filtered = category
+		? galleryItems.filter((item) => item.category === category)
+		: galleryItems;
 	return filtered.map((item) => ({
 		id: item.id,
 		category: item.category,

@@ -1,12 +1,7 @@
 import type {Localized} from './cafe';
 
 export type MenuCategoryId =
-	| 'lunch-combo'
-	| 'crepes'
-	| 'ufo-burgers'
-	| 'kitchen'
-	| 'drinks'
-	| 'desserts';
+	'lunch-combo' | 'crepes' | 'ufo-burgers' | 'kitchen' | 'drinks' | 'desserts';
 
 export type MenuTag = 'signature' | 'savoury' | 'sweet' | 'seasonal' | 'takeaway';
 

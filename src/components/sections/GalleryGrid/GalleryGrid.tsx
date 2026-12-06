@@ -47,7 +47,7 @@ export default function GalleryGrid({
 	const visibleItems =
 		activeCategory === 'all' ? items : items.filter((item) => item.category === activeCategory);
 
-	const activeItem = selectedIndex !== null ? visibleItems[selectedIndex] ?? null : null;
+	const activeItem = selectedIndex !== null ? (visibleItems[selectedIndex] ?? null) : null;
 
 	useEffect(() => {
 		if (selectedIndex === null) return;
@@ -64,9 +64,7 @@ export default function GalleryGrid({
 					prev === null ? null : (prev - 1 + visibleItems.length) % visibleItems.length,
 				);
 			} else if (event.key === 'ArrowRight') {
-				setSelectedIndex((prev) =>
-					prev === null ? null : (prev + 1) % visibleItems.length,
-				);
+				setSelectedIndex((prev) => (prev === null ? null : (prev + 1) % visibleItems.length));
 			}
 		};
 

@@ -43,12 +43,12 @@
 }
 
 .active {
-	background-color: var(--bg-forest);
-	color: var(--ink-on-dark);
+	background-color: var(--pill-active-bg);
+	color: var(--pill-active-ink);
 }
 
 .active:hover {
-	color: var(--ink-on-dark);
+	color: var(--pill-active-ink);
 }
 
 .dark .active {

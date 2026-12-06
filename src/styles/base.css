@@ -203,21 +203,21 @@ ol {
 }
 
 .btn--primary {
-	background-color: var(--bg-forest);
-	color: var(--ink-on-dark);
+	background-color: var(--btn-primary-bg);
+	color: var(--btn-primary-ink);
 }
 
 .btn--primary:hover {
-	background-color: var(--bg-forest-elevated);
+	background-color: var(--btn-primary-hover);
 }
 
 .section--forest .btn--primary {
-	background-color: var(--bg);
+	background-color: var(--ink-on-dark);
 	color: var(--bg-forest);
 }
 
 .section--forest .btn--primary:hover {
-	background-color: var(--bg-elevated);
+	background-color: var(--ink-on-dark-muted);
 }
 
 .btn--secondary {

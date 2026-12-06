@@ -68,9 +68,7 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
 				lunchLabel={tCommon('lunchLabel')}
 				lunchValue={`${info.lunchCombo.opens}–${info.lunchCombo.closes} · ${priceText}`}
 				imageBadge={tHome('heroImageBadge')}
-				imageAlt={
-					allCategories.find((c) => c.id === 'drinks')?.image.alt ?? info.name
-				}
+				imageAlt={allCategories.find((c) => c.id === 'drinks')?.image.alt ?? info.name}
 			/>
 
 			<LunchComboBand

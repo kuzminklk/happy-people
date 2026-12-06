@@ -4,6 +4,7 @@ import type {Locale} from '@/i18n/routing';
 import {getCafeInfo} from '@/content';
 import BrandMark from '@/components/ui/BrandMark';
 import LocaleSwitcher from '@/components/ui/LocaleSwitcher';
+import ThemeSwitcher from '@/components/theme/ThemeSwitcher';
 import {Phone} from '@/components/ui/Icons';
 import MobileNav from './MobileNav';
 import styles from './SiteHeader.module.css';
@@ -47,6 +48,10 @@ export default async function SiteHeader() {
 				</nav>
 
 				<div className={styles.actions}>
+					<ThemeSwitcher
+						toDarkLabel={tA11y('themeSwitchToDark')}
+						toLightLabel={tA11y('themeSwitchToLight')}
+					/>
 					<div className={styles.desktopOnly}>
 						<LocaleSwitcher ariaLabel={tA11y('languageSwitch')} />
 					</div>
