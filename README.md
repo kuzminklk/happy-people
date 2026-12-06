@@ -19,9 +19,9 @@ Version Control: Git, GitHub
 
 ### Live
 
-- Russian — https://happy-people.vercel.app/ru
-- Belarusian — https://happy-people.vercel.app/be
-- English — https://happy-people.vercel.app/en
+- Russian — https://happy-people-khaki.vercel.app/ru
+- Belarusian — https://happy-people-khaki.vercel.app/be
+- English — https://happy-people-khaki.vercel.app/en
 
 ### Documentation
 
