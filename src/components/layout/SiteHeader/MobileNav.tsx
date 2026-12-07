@@ -1,6 +1,7 @@
 'use client';
 
 import {useEffect, useRef, useState} from 'react';
+import {createPortal} from 'react-dom';
 import {Link, usePathname} from '@/i18n/navigation';
 import LocaleSwitcher from '@/components/ui/LocaleSwitcher';
 import {CloseIcon, MenuIcon, Phone} from '@/components/ui/Icons';
@@ -78,58 +79,61 @@ export default function MobileNav({
 				<MenuIcon size={22} />
 			</button>
 
-			{open ? (
-				<div
-					id="mobile-drawer"
-					role="dialog"
-					aria-modal="true"
-					aria-label={navLabel}
-					className={styles.drawer}
-				>
-					<div className={styles.drawerHeader}>
-						<LocaleSwitcher ariaLabel={languageLabel} />
-						<button
-							ref={closeRef}
-							type="button"
-							className={styles.closeBtn}
-							aria-label={closeLabel}
-							onClick={handleClose}
+			{open && typeof document !== 'undefined'
+				? createPortal(
+						<div
+							id="mobile-drawer"
+							role="dialog"
+							aria-modal="true"
+							aria-label={navLabel}
+							className={styles.drawer}
 						>
-							<CloseIcon size={24} />
-						</button>
-					</div>
+							<div className={styles.drawerHeader}>
+								<LocaleSwitcher ariaLabel={languageLabel} />
+								<button
+									ref={closeRef}
+									type="button"
+									className={styles.closeBtn}
+									aria-label={closeLabel}
+									onClick={handleClose}
+								>
+									<CloseIcon size={24} />
+								</button>
+							</div>
 
-					<nav aria-label={navLabel} className={styles.drawerNav}>
-						<ul className={styles.drawerList}>
-							{items.map((item) => {
-								const active = pathname === item.href;
-								return (
-									<li key={item.href}>
-										<Link
-											href={item.href}
-											className={`${styles.drawerLink} ${active ? styles.active : ''}`}
-											onClick={() => setOpenForPath(null)}
-										>
-											{item.label}
-										</Link>
-									</li>
-								);
-							})}
-						</ul>
-					</nav>
+							<nav aria-label={navLabel} className={styles.drawerNav}>
+								<ul className={styles.drawerList}>
+									{items.map((item) => {
+										const active = pathname === item.href;
+										return (
+											<li key={item.href}>
+												<Link
+													href={item.href}
+													className={`${styles.drawerLink} ${active ? styles.active : ''}`}
+													onClick={() => setOpenForPath(null)}
+												>
+													{item.label}
+												</Link>
+											</li>
+										);
+									})}
+								</ul>
+							</nav>
 
-					<div className={styles.drawerFooter}>
-						<p className={styles.meta}>{hoursDisplay}</p>
-						<p className={styles.meta}>{addressDisplay}</p>
-						<a href={phoneHref} className={`btn btn--primary ${styles.drawerCta}`}>
-							<Phone size={18} />
-							<span>
-								{bookLabel} · {phoneDisplay}
-							</span>
-						</a>
-					</div>
-				</div>
-			) : null}
+							<div className={styles.drawerFooter}>
+								<p className={styles.meta}>{hoursDisplay}</p>
+								<p className={styles.meta}>{addressDisplay}</p>
+								<a href={phoneHref} className={`btn btn--primary ${styles.drawerCta}`}>
+									<Phone size={18} />
+									<span>
+										{bookLabel} · {phoneDisplay}
+									</span>
+								</a>
+							</div>
+						</div>,
+						document.body,
+					)
+				: null}
 		</div>
 	);
 }

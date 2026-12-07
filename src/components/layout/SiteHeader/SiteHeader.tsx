@@ -54,15 +54,15 @@ export default async function SiteHeader() {
 					/>
 					<div className={styles.desktopOnly}>
 						<LocaleSwitcher ariaLabel={tA11y('languageSwitch')} />
+						<a
+							href={info.phoneHref}
+							className={`btn btn--primary ${styles.bookBtn}`}
+							aria-label={tCommon('phoneAria')}
+						>
+							<Phone size={16} />
+							<span>{tCommon('bookTable')}</span>
+						</a>
 					</div>
-					<a
-						href={info.phoneHref}
-						className={`btn btn--primary ${styles.bookBtn}`}
-						aria-label={tCommon('phoneAria')}
-					>
-						<Phone size={16} />
-						<span>{tCommon('bookTable')}</span>
-					</a>
 					<MobileNav
 						items={navItems}
 						openLabel={tA11y('openMenu')}

@@ -9,6 +9,10 @@
 	align-items: center;
 }
 
+.grid > * {
+	min-width: 0;
+}
+
 .copy {
 	display: flex;
 	flex-direction: column;

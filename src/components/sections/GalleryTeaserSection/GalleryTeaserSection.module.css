@@ -7,6 +7,10 @@
 	margin-bottom: clamp(2rem, 4vw, 3rem);
 }
 
+.header > * {
+	min-width: 0;
+}
+
 .title {
 	margin-top: 0.75rem;
 	font-size: var(--text-h1);
