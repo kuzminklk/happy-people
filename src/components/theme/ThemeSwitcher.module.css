@@ -12,16 +12,36 @@
 	transition:
 		background-color var(--duration-fast) var(--ease-out),
 		border-color var(--duration-fast) var(--ease-out),
-		color var(--duration-fast) var(--ease-out);
+		color var(--duration-fast) var(--ease-out),
+		transform var(--duration-fast) var(--ease-out);
+}
+
+.button svg {
+	transition: transform var(--duration-base) var(--ease-out);
 }
 
 .button:hover {
 	border-color: var(--border-strong);
 	color: var(--accent-text);
+	transform: translateY(-1px);
+}
+
+.button:hover svg {
+	transform: rotate(15deg) scale(1.06);
+}
+
+.button:active {
+	transform: scale(0.95);
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.button {
+	.button,
+	.button svg {
 		transition: none;
+	}
+	.button:hover,
+	.button:active,
+	.button:hover svg {
+		transform: none;
 	}
 }

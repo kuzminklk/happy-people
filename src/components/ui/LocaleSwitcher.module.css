@@ -45,6 +45,7 @@
 .active {
 	background-color: var(--pill-active-bg);
 	color: var(--pill-active-ink);
+	box-shadow: 0 2px 8px -3px rgba(0, 0, 0, 0.2);
 }
 
 .active:hover {
@@ -58,4 +59,10 @@
 
 .dark .active:hover {
 	color: var(--bg-forest);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.item {
+		transition: none;
+	}
 }

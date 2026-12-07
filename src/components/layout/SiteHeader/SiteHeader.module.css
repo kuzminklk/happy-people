@@ -5,7 +5,8 @@
 	width: 100%;
 	height: var(--header-h);
 	background-color: var(--header-bg);
-	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(16px) saturate(140%);
+	backdrop-filter: blur(16px) saturate(140%);
 	border-bottom: 1px solid var(--border);
 }
 

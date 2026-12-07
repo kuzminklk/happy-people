@@ -4,6 +4,11 @@
 	box-sizing: border-box;
 }
 
+::selection {
+	background-color: var(--selection-bg);
+	color: var(--ink);
+}
+
 html {
 	-webkit-text-size-adjust: 100%;
 	scroll-behavior: smooth;
@@ -14,6 +19,20 @@ html {
 	html {
 		scroll-behavior: auto;
 	}
+}
+
+html.theme-transition,
+html.theme-transition body,
+html.theme-transition header,
+html.theme-transition footer,
+html.theme-transition section,
+html.theme-transition article,
+html.theme-transition .btn {
+	transition:
+		background-color 320ms var(--ease-out),
+		color 320ms var(--ease-out),
+		border-color 320ms var(--ease-out),
+		box-shadow 320ms var(--ease-out);
 }
 
 body {
@@ -31,6 +50,21 @@ body {
 main {
 	width: 100%;
 	overflow-x: clip;
+}
+
+.page-transition {
+	animation: pageEnter 380ms var(--ease-out) both;
+}
+
+@keyframes pageEnter {
+	from {
+		opacity: 0;
+		transform: translateY(6px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 img,
@@ -140,6 +174,7 @@ ol {
 
 .section--forest {
 	background-color: var(--bg-forest);
+	background-image: var(--forest-glow);
 	color: var(--ink-on-dark);
 }
 
@@ -211,11 +246,25 @@ ol {
 		background-color var(--duration-fast) var(--ease-out),
 		color var(--duration-fast) var(--ease-out),
 		border-color var(--duration-fast) var(--ease-out),
+		box-shadow var(--duration-fast) var(--ease-out),
 		transform var(--duration-fast) var(--ease-out);
 }
 
+.btn svg {
+	flex-shrink: 0;
+	transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.btn:hover {
+	transform: translateY(-1px);
+}
+
+.btn:hover svg:not(:first-child) {
+	transform: translateX(3px);
+}
+
 .btn:active {
-	transform: translateY(1px);
+	transform: translateY(0) scale(0.985);
 }
 
 .btn--primary {
@@ -225,6 +274,7 @@ ol {
 
 .btn--primary:hover {
 	background-color: var(--btn-primary-hover);
+	box-shadow: var(--shadow-btn);
 }
 
 .section--forest .btn--primary {
@@ -263,6 +313,7 @@ ol {
 	align-items: center;
 	gap: 0.35rem;
 	font-weight: 500;
+	transition: color var(--duration-fast) var(--ease-out);
 }
 
 .link-underline::after {
@@ -275,7 +326,7 @@ ol {
 	background: currentColor;
 	transform: scaleX(0);
 	transform-origin: left;
-	transition: transform var(--duration-fast) var(--ease-out);
+	transition: transform var(--duration-base) var(--ease-out);
 }
 
 .link-underline:hover::after,
@@ -284,12 +335,28 @@ ol {
 }
 
 @media (prefers-reduced-motion: reduce) {
+	.page-transition {
+		animation: none;
+	}
+	html.theme-transition,
+	html.theme-transition body,
+	html.theme-transition header,
+	html.theme-transition footer,
+	html.theme-transition section,
+	html.theme-transition article,
+	html.theme-transition .btn {
+		transition: none;
+	}
 	.btn,
+	.btn svg,
+	.link-underline,
 	.link-underline::after,
 	.skip-link {
 		transition: none;
 	}
-	.btn:active {
+	.btn:hover,
+	.btn:active,
+	.btn:hover svg:not(:first-child) {
 		transform: none;
 	}
 }

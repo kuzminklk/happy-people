@@ -12,6 +12,20 @@
 
 .seal {
 	flex-shrink: 0;
+	transition: transform var(--duration-base) var(--ease-out);
+}
+
+.root:hover .seal {
+	transform: rotate(-5deg) scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.seal {
+		transition: none;
+	}
+	.root:hover .seal {
+		transform: none;
+	}
 }
 
 .words {

@@ -4,6 +4,8 @@ export const THEME_STORAGE_KEY = 's4l-theme';
 export const PREFERS_DARK_QUERY = '(prefers-color-scheme: dark)';
 export const THEME_EVENT = 's4l-theme-change';
 
+let transitionTimer: number | undefined;
+
 /**
  * Resolve active theme from a stored user choice and OS colour preference.
  */
@@ -34,6 +36,16 @@ export function readClientTheme(): Theme {
 export function applyTheme(theme: Theme): void {
 	if (typeof document === 'undefined') return;
 	const root = document.documentElement;
+	const reduceMotion = Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+
+	if (!reduceMotion) {
+		root.classList.add('theme-transition');
+		window.clearTimeout(transitionTimer);
+		transitionTimer = window.setTimeout(() => {
+			root.classList.remove('theme-transition');
+		}, 360);
+	}
+
 	root.dataset.theme = theme;
 	root.style.colorScheme = theme;
 	try {

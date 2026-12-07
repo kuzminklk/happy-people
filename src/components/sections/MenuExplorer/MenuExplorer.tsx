@@ -105,7 +105,7 @@ export default function MenuExplorer({
 				<p className={styles.waiterNote}>{waiterNote}</p>
 			</div>
 
-			<div className={styles.sections}>
+			<div key={active} className={styles.sections}>
 				{visibleCategories.map((cat) => {
 					const catItems = items.filter((item) => item.category === cat.id);
 					return (
