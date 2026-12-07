@@ -118,6 +118,8 @@ export default async function HomePage({params}: {params: Promise<{locale: strin
 				title={tHome('visitTitle')}
 				text={tHome('visitText')}
 				bookLabel={tCommon('bookTable')}
+				phoneAriaLabel={tCommon('phoneAria')}
+				phoneLabel={tCommon('phoneLabel')}
 				phoneHref={info.phoneHref}
 				phoneDisplay={info.phone}
 				hoursLabel={tCommon('hoursLabel')}

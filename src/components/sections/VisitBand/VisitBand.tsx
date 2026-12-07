@@ -7,6 +7,8 @@ export default function VisitBand({
 	title,
 	text,
 	bookLabel,
+	phoneAriaLabel,
+	phoneLabel,
 	phoneHref,
 	phoneDisplay,
 	hoursLabel,
@@ -22,6 +24,8 @@ export default function VisitBand({
 	title: string;
 	text: string;
 	bookLabel: string;
+	phoneAriaLabel: string;
+	phoneLabel: string;
 	phoneHref: string;
 	phoneDisplay: string;
 	hoursLabel: string;
@@ -41,11 +45,9 @@ export default function VisitBand({
 					<h2 className={`display ${styles.title}`}>{title}</h2>
 					<p className={styles.text}>{text}</p>
 					<div className={styles.actions}>
-						<a href={phoneHref} className="btn btn--primary">
+						<a href={phoneHref} aria-label={phoneAriaLabel} className="btn btn--primary">
 							<Phone size={17} />
-							<span>
-								{bookLabel} · {phoneDisplay}
-							</span>
+							<span>{bookLabel}</span>
 						</a>
 						<a
 							href={yandexMapsUrl}
@@ -77,6 +79,17 @@ export default function VisitBand({
 							</dt>
 							<dd>
 								<address>{addressValue}</address>
+							</dd>
+						</div>
+						<div className={styles.row}>
+							<dt className="label">
+								<Phone size={14} />
+								<span>{phoneLabel}</span>
+							</dt>
+							<dd className="tabular">
+								<a href={phoneHref} className={styles.phoneLink}>
+									{phoneDisplay}
+								</a>
 							</dd>
 						</div>
 					</dl>

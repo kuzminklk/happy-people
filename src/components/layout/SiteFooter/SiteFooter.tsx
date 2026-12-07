@@ -51,9 +51,7 @@ export default async function SiteFooter() {
 							aria-label={tCommon('phoneAria')}
 						>
 							<Phone size={18} />
-							<span>
-								{tCommon('bookTable')} · {info.phone}
-							</span>
+							<span>{tCommon('bookTable')}</span>
 						</a>
 					</div>
 				</div>
